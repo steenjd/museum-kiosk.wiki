@@ -10,7 +10,7 @@ Lists and comparisons:
 
 https://porteus-kiosk.org
 
-Buy an amd64 mini PC and attach it to a touchscreen monitor. Might need to buy speakers if JS app uses audio. Buy two USB sticks per kiosk, or one USB stick and one SD card.
+Buy a mini PC with an amd64/x86_64 type processor architecture (the most common for Windows PCs) and attach it to a touchscreen monitor. Might need to buy speakers if JS app uses audio. Buy two USB sticks per kiosk, or one USB stick and one SD card.
 
 Customizable and has [add-on packages](http://porteus-kiosk.org/public/4.7/) for Firefox, Chrome, Java, fonts, printing, SSH server. Can disable keyboard, mouse, and mouse pointer.
 
