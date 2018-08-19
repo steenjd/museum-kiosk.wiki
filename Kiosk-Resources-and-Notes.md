@@ -21,6 +21,9 @@ Can be configured so that Firefox loads without the nav bar, and so that the `in
 Configuration parameters (a set of params can be saved and reused instead of going through the setup wizard when building a new kiosk image):  
 https://porteus-kiosk.org/parameters.html
 
+If the kiosk will be used offline (no network connection), [configure the wired network connection with a static IP address](https://porteus-kiosk.org/parameters.html#ip_address). If you were to use DHCP instead of static IP, you would get a "Gateway not found" error after a one-minute delay during boot.  
+Source: http://porteus-kiosk.org/faq.html#19
+
 ### KioWare for Android Kiosk App
 
 * product page: https://www.kioware.com/android.aspx  
