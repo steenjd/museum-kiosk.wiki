@@ -24,6 +24,24 @@ https://porteus-kiosk.org/parameters.html
 If the kiosk will be used offline (no network connection), [configure the wired network connection with a static IP address](https://porteus-kiosk.org/parameters.html#ip_address). If you were to use DHCP instead of static IP, you would get a "Gateway not found" error after a one-minute delay during boot.  
 Source: http://porteus-kiosk.org/faq.html#19
 
+Suggested configuration to use in the Porteus Kiosk Wizard (import as a config file at an early wizard step) — use `hide_mouse=2` if you are testing the kiosk system without a touchscreen:  
+```
+connection=wired
+ip_address=192.168.253.253
+netmask=255.255.255.255
+browser=firefox
+enable_file_protocol=yes
+homepage=file:///media/apps/index.html
+disable_navigation_bar=yes
+disable_zoom_controls=yes
+search_engine=duckduckgo
+removable_devices=yes
+default_sound_card=0.0
+hide_mouse=yes
+right_mouse_click=no
+additional_components=uefi.zip 06-fonts.xzm
+```
+
 ### KioWare for Android Kiosk App
 
 * product page: https://www.kioware.com/android.aspx  
