@@ -1,5 +1,13 @@
 # Kiosk Resources and Notes
 
+## App Architecture
+
+Build the interactive app using modern HTML and JavaScript, in files that will be stored locally on each kiosk and loaded automatically by the kiosk's web browser at startup. This is the "JS app" referred to later in this document. For added security, kiosks will not have network connections. The app files will be stored on USB flash drives or SD cards that can be unplugged and updated manually on the computer that has the new app code.
+
+HTML+JS development does not require such highly specialized app devleopment tools as native app development (e.g., Android, iOS) would require. Apps can be tested on any modern web browser. The popularity of open-source HTML+JS frameworks, such as React.js and AngularJS, means that software developers will be relatively easy to find.
+
+The kiosk is assumed to have a touchscreen display as the only user interface, no mouse or keyboard. The user should be prevented from "breaking out" of the app and into the kiosk operating system. The browser and the JS app will run fullscreen. The kiosk may require a museum attendant to launch the app initially on system startup, but thereafter should require no administrative intervention until the kiosk is next restarted.
+
 ## Kiosk kits
 
 Lists and comparisons:
